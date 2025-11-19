@@ -1,0 +1,16 @@
+{
+    "name": "ashmoon32/mini-social-app",
+    "autoload": {
+        "psr-4": {
+            "Ashmoon32\\MiniSocialApp\\": "src/",
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ashmoon32",
+            "email": "nyeinmaung3021@gmail.com"
+        }
+    ],
+    "require": { }
+}
